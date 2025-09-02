@@ -85,6 +85,7 @@ export default function Login() {
           >
             Se connecter
           </button>
+          <p>Mot de passe oublie ? <a href="#">Cliquez ici</a></p>
         </form>
       </div>
     </div>
